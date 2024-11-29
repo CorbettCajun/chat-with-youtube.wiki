@@ -35,12 +35,14 @@ graph TB
 ## Component Overview
 
 ### Frontend Layer
+
 - Next.js application with React
 - Real-time chat interface
 - Progress indicators
 - Document management UI
 
 ### API Layer
+
 - RESTful endpoints
 - WebSocket connections
 - Request validation
@@ -48,17 +50,20 @@ graph TB
 - Authentication
 
 ### Processing Layer
+
 - Worker pool for batch operations
 - YouTube content processing
 - Text chunking and embedding
 - Vector storage management
 
 ### Storage Layer
+
 - Pinecone vector database
 - Redis cache
 - File system storage
 
 ### Monitoring Layer
+
 - Prometheus metrics
 - Grafana dashboards
 - Loki log aggregation
@@ -67,6 +72,7 @@ graph TB
 ## Data Flow
 
 1. **Content Processing**
+
    ```mermaid
    sequenceDiagram
        participant User
@@ -87,6 +93,7 @@ graph TB
    ```
 
 2. **Chat Interaction**
+
    ```mermaid
    sequenceDiagram
        participant User
